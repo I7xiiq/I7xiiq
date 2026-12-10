@@ -1,16 +1,21 @@
+<!-- ============================================================
+  GitHub profile README
+  How to use: create a PUBLIC repo named exactly like your GitHub username,
+  tick "Add a README", then paste this file's content into README.md.
+  Replace everything written in [BRACKETS] and the YOUR-USERNAME links.
+============================================================ -->
+
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://raw.githubusercontent.com/I7xiiq/superstore-eda/main/header_banner.png" alt="Ahmed Magd Banner" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=190&section=header&text=%5BYOUR%20NAME%5D&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=AI%20Undergraduate%20%C2%B7%20Data%20Analysis%20%C2%B7%20Machine%20Learning&descSize=16&descAlignY=60" alt="header" />
 
-<br>
+![University](https://img.shields.io/badge/Kafrelsheikh%20University-AI%20Undergraduate-6e40c9?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-EDA%20%26%20Machine%20Learning-2ea44f?style=flat-square)
+![Mindset](https://img.shields.io/badge/Mindset-Learn%20%C2%B7%20Build%20%C2%B7%20Repeat-0d1117?style=flat-square)
 
-<!-- Badges -->
-<img src="https://img.shields.io/badge/AI_Undergraduate-Kafrelsheikh_University-6c4ab6?style=flat-square&logo=gitbook&logoColor=white" alt="AI Undergraduate"> &nbsp; <img src="https://img.shields.io/badge/Focus-Data_Analysis_%26_ML-51328c?style=flat-square&logo=python&logoColor=white" alt="Focus"> &nbsp; <img src="https://img.shields.io/badge/Mindset-Learn_•_Model_•_Deploy-3a1b66?style=flat-square" alt="Mindset">
-
-<br>
-
-<a href="https://github.com/I7xiiq"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a> &nbsp; <a href="https://i7xiiq.github.io/superstore-eda/"><img src="https://img.shields.io/badge/Portfolio-Live_Report-0077B5?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Report"></a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR-USERNAME?tab=repositories)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
 
 </div>
 
@@ -22,104 +27,128 @@ I am a second-year **Artificial Intelligence undergraduate** at Kafrelsheikh Uni
 
 - **What drives me:** Understanding how data, algorithms, and models fit together to solve real-world problems. I enjoy moving past basic metrics to uncover deep patterns, structural inefficiencies, and predictive trends.
 - **My path:** Currently sharpening my skills in **Exploratory Data Analysis (EDA)** and classical **Machine Learning (ML)**, with upcoming plans to dive deeply into **Natural Language Processing (NLP)** and **Deep Learning (DL)**.
-- **Beyond coding:** I maintain strict daily discipline—whether sticking to rigorous technical study schedules or following progression in weight training. I believe continuous, consistent execution is what builds mastery.
+- **Beyond coding:** I maintain strict daily discipline, whether sticking to rigorous technical study schedules or following progression in weight training. I believe continuous, consistent execution is what builds mastery.
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### 💻 Languages & Development
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> &nbsp;
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" /> &nbsp;
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-</p>
 
-**Programming:** Python • C++ • C
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+
+**Programming:** Python · C++ · C
 
 ### 📊 Data Science & Machine Learning
-<p align="left">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> &nbsp;
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> &nbsp;
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" /> &nbsp;
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" /> &nbsp;
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn" />
-</p>
 
-**Libraries:** Pandas • NumPy • Scikit-Learn • Matplotlib • Seaborn
+![Pandas](https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/MATPLOTLIB-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/SEABORN-4C72B0?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OPENCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+**Libraries:** Pandas · NumPy · Scikit-Learn · Matplotlib · Seaborn · OpenCV
 
 ### ⚙️ DevOps & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> &nbsp;
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> &nbsp;
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> &nbsp;
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" /> &nbsp;
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-</p>
 
-**Tools:** Docker • Git • GitHub • VS Code • Jupyter Notebook
+![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/JUPYTER-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+**Tools:** Docker · Git · GitHub · VS Code · Jupyter Notebook
 
 ### 🧠 Technical Foundations
-`Data Structures` • `Algorithms` • `Object-Oriented Programming (OOP)` • `Exploratory Data Analysis (EDA)` • `Machine Learning Fundamentals` • `Problem Solving`
+
+`Data Structures` · `Algorithms` · `Object-Oriented Programming (OOP)` · `Exploratory Data Analysis (EDA)` · `Machine Learning Fundamentals` · `Problem Solving`
 
 ---
 
-## 📁 Featured Projects
+## 📂 Featured Projects
 
-<table width="100%">
+<table>
 <tr>
 <td width="50%" valign="top">
 
-### Sample Superstore — EDA & Audit
-`DATA ANALYSIS • PROFITABILITY AUDIT`
+### 📈 EDA: Superstore Sales
+`PROJECT / 01` · **Python · Pandas · Seaborn**
 
-An end-to-end profitability audit on 9,994 order lines. Uncovered -$135K in discount-driven losses, analyzed Furniture margin leaks, mapped RFM customer segments, and isolated "Toxic VIP" accounts.
+End-to-end exploratory analysis of 9,994 retail order lines (2014-2017): sales trends, category and region performance, discount impact, and customer segmentation (RFM).
 
-`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square)
+![EDA](https://img.shields.io/badge/EDA-6e40c9?style=flat-square)
 
-<br>
-
-<a href="https://github.com/I7xiiq/superstore-eda"><strong>View Repository ↗</strong></a> &nbsp;&nbsp; <a href="https://i7xiiq.github.io/superstore-eda/"><strong>Live Report ↗</strong></a>
+[**View repository ↗**](https://github.com/YOUR-USERNAME/superstore-eda)
 
 </td>
 <td width="50%" valign="top">
 
-### QuickDraw ML Classifier
-`MACHINE LEARNING • COMPUTER VISION`
+### 🎨 OpenCV Paint App
+`PROJECT / 02` · **Python · OpenCV**
 
-Multi-class sketch classification pipeline trained on Google's QuickDraw dataset (345 categories). Implemented HOG feature extraction, data preprocessing, and linear classifiers.
+A drawing app built with OpenCV windows and trackbars, with image capture from a phone camera.
 
-`Python` `Scikit-Learn` `NumPy` `Computer Vision`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square)
+![GUI](https://img.shields.io/badge/Trackbars%20GUI-6e40c9?style=flat-square)
 
-<br>
-
-<a href="https://github.com/I7xiiq/quickdraw-ml-classifier"><strong>View Repository ↗</strong></a>
+[**View repository ↗**](https://github.com/YOUR-USERNAME/opencv-paint-app)
 
 </td>
 </tr>
 </table>
 
+<details>
+<summary><b>✦ EDA: Superstore Sales: Key findings & technical highlights</b></summary>
+
 <br>
 
-<details>
-<summary>▶ ✦ Sample Superstore EDA — Features & Technical Highlights</summary>
+**Business findings**
+- Sales reached **$2.30M** with **$286K** profit (**12.47%** margin). Sales grew **+29%** in 2016 and **+20%** in 2017 after a small dip in 2015 (-2.8%).
+- Discounts **above 20%** lose about **$135K** without increasing the quantity bought (it stays around 3.6-4.1 items).
+- **Furniture** has a weak **2.49%** margin (vs. about 17% for Technology and Office Supplies), pulled down by **Tables** (-$17.7K) and **Bookcases** (-$3.5K). Tables are profitable with no discount (+$13K) but lose money at 30-50% discounts.
+- **Central** is the weakest region (7.92% margin), and **Champions + At Risk** customers drive about **61%** of revenue.
 
-- **Discount Threshold Analysis:** Quantified profit erosion beyond the 20% discount ceiling, proving that higher discounts do not increase unit volumes.
-- **Segment & Sub-Category Auditing:** Identified Tables (-$17.7K) and Bookcases (-$3.5K) as Furniture's primary loss drivers.
-- **RFM Customer Segmentation:** Classified 793 customers into 5 strategic tiers (Champions, Loyal, At Risk, Potential, Lost) using Recency, Frequency, and Monetary scoring.
-- **Toxic VIP Detection:** Discovered high-revenue clients generating net losses due to excessive average discounting (12%–25%).
+**Technical highlights**
+- Fixed the file encoding error (`windows-1252`), cleaned the data, and engineered `Year`, `Month`, `Profit Margin`, and `Shipping Days`.
+- `groupby`, `agg`, `pivot_table`, and seaborn heatmaps for category / region / discount analysis.
+- RFM customer segmentation with `qcut` and `np.select`, plus a "Toxic VIP" check for high-sales customers with negative profit.
+- Final section with business insights and recommendations (cap discounts at 20%, fix Furniture pricing, win back At Risk customers).
+
 </details>
 
 <details>
-<summary>▶ ✦ QuickDraw ML Classifier — Features & Technical Highlights</summary>
+<summary><b>✦ OpenCV Paint App: Features & technical highlights</b></summary>
 
-- **Feature Extraction:** Used Histogram of Oriented Gradients (HOG) to capture geometric stroke patterns from 28x28 pixel sketch drawings.
-- **Data Pipeline:** Scaled processing for high-volume category subsets, normalizing orientations and managing class distribution.
-- **Classification & Metrics:** Built and evaluated classifiers using Scikit-Learn with confusion matrix and multi-class classification reporting.
+<br>
+
+- GUI built with OpenCV windows and **trackbars** (for example, to control drawing settings).
+- Image capture from a **phone camera**.
+- Written in Python and developed in VS Code.
+
 </details>
+
+<sub>All projects are academic and learning projects, not production systems.</sub>
+
+---
+
+## 🎯 Currently Working On
+
+| | |
+|---|---|
+| 🔍 **Now** | Exploratory Data Analysis and classical Machine Learning |
+| 🧠 **Next** | Natural Language Processing (NLP) and Deep Learning (DL) |
+| 📌 **Goal** | Build a portfolio of clear, insight-driven data projects |
 
 ---
 
 <div align="center">
-  <sub>Built with dedication by <strong>Ahmed Magd</strong></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:0d1117&height=100&section=footer" alt="footer" />
+
 </div>
