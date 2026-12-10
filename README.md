@@ -11,7 +11,7 @@
 
 <br/>
 
-<a href="https://linkedin.com/in/ahmed-magd-43998b37b"><img src="assets/icons/linkedin.svg" width="52" alt="LinkedIn" /></a>
+<a href="https://linkedin.com/in/ahmed-magd-43998b37b"><img src="assets/icons/linkedin.svg" width="52" alt="LinkedIn" /></a>&nbsp;
 <a href="https://github.com/I7xiiq?tab=repositories"><img src="assets/icons/github.svg" width="52" alt="GitHub" /></a>
 
 </div>
@@ -32,37 +32,45 @@ I am a second-year **Artificial Intelligence undergraduate** at Kafrelsheikh Uni
 
 #### 💻 Languages & Development
 
-<img src="assets/icons/python.svg" width="64" alt="Python" />
-<img src="assets/icons/cpp.svg" width="64" alt="C++" />
-<img src="assets/icons/c.svg" width="64" alt="C" />
+<p align="left">
+  <img src="assets/icons/python.svg" width="64" alt="Python" />&nbsp;
+  <img src="assets/icons/cpp.svg" width="64" alt="C++" />&nbsp;
+  <img src="assets/icons/c.svg" width="64" alt="C" />
+</p>
 
 **Programming:** Python · C++ · C
 
 #### 📊 Data Science & Machine Learning
 
-<img src="assets/icons/pandas.svg" width="64" alt="Pandas" />
-<img src="assets/icons/numpy.svg" width="64" alt="NumPy" />
-<img src="assets/icons/sklearn.svg" width="64" alt="Scikit-Learn" />
-<img src="assets/icons/matplotlib.svg" width="64" alt="Matplotlib" />
-<img src="assets/icons/seaborn.svg" width="64" alt="Seaborn" />
-<img src="assets/icons/opencv.svg" width="64" alt="OpenCV" />
+<p align="left">
+  <img src="assets/icons/pandas.svg" width="64" alt="Pandas" />&nbsp;
+  <img src="assets/icons/numpy.svg" width="64" alt="NumPy" />&nbsp;
+  <img src="assets/icons/sklearn.svg" width="64" alt="Scikit-Learn" />&nbsp;
+  <img src="assets/icons/matplotlib.svg" width="64" alt="Matplotlib" />&nbsp;
+  <img src="assets/icons/seaborn.svg" width="64" alt="Seaborn" />&nbsp;
+  <img src="assets/icons/opencv.svg" width="64" alt="OpenCV" />
+</p>
 
 **Libraries:** Pandas · NumPy · Scikit-Learn · Matplotlib · Seaborn · OpenCV
 
 #### 🌐 Web & Apps
 
-<img src="assets/icons/flask.svg" width="64" alt="Flask" />
-<img src="assets/icons/html5.svg" width="64" alt="HTML5" />
+<p align="left">
+  <img src="assets/icons/flask.svg" width="64" alt="Flask" />&nbsp;
+  <img src="assets/icons/html5.svg" width="64" alt="HTML5" />
+</p>
 
 **Web:** Flask · HTML5 Canvas
 
 #### ⚙️ DevOps & Tools
 
-<img src="assets/icons/docker.svg" width="64" alt="Docker" />
-<img src="assets/icons/git.svg" width="64" alt="Git" />
-<img src="assets/icons/github.svg" width="64" alt="GitHub" />
-<img src="assets/icons/vscode.svg" width="64" alt="VS Code" />
-<img src="assets/icons/jupyter.svg" width="64" alt="Jupyter" />
+<p align="left">
+  <img src="assets/icons/docker.svg" width="64" alt="Docker" />&nbsp;
+  <img src="assets/icons/git.svg" width="64" alt="Git" />&nbsp;
+  <img src="assets/icons/github.svg" width="64" alt="GitHub" />&nbsp;
+  <img src="assets/icons/vscode.svg" width="64" alt="VS Code" />&nbsp;
+  <img src="assets/icons/jupyter.svg" width="64" alt="Jupyter" />
+</p>
 
 **Tools:** Docker · Git · GitHub · VS Code · Jupyter Notebook
 
@@ -107,7 +115,7 @@ I am a second-year **Artificial Intelligence undergraduate** at Kafrelsheikh Uni
 - RFM customer segmentation with `qcut` and `np.select`, plus a "Toxic VIP" check for high-sales customers with negative profit.
 - Closing section with business insights and recommendations (cap discounts at 20%, fix Furniture pricing, win back At Risk customers).
 
-[**Repository ↗**](https://github.com/I7xiiq/superstore-eda)
+[**Repository ↗**](https://github.com/I7xiiq/superstore-eda) · [**Live Report ↗**](https://i7xiiq.github.io/superstore-eda/)
 
 </details>
 
