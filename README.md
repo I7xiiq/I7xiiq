@@ -1,60 +1,73 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="AHMED MAGD" width="560" />
-
-<br/><br/>
-
-<a href="https://linkedin.com/in/ahmed-magd-43998b37b"><img src="assets/icons/linkedin.svg" width="34" alt="LinkedIn" /></a>&nbsp;&nbsp;
-<a href="https://github.com/I7xiiq?tab=repositories"><img src="assets/icons/github.svg" width="34" alt="GitHub" /></a>
-
-</div>
+<img src="assets/banner.svg" alt="Ahmed Magd, AI Undergraduate" width="100%" />
 
 <br/>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<a href="https://linkedin.com/in/ahmed-magd-43998b37b"><img src="assets/icons/linkedin.svg" width="38" alt="LinkedIn" /></a>&nbsp;&nbsp;
+<a href="https://github.com/I7xiiq?tab=repositories"><img src="assets/icons/github.svg" width="38" alt="GitHub" /></a>
 
-### About
-
-Second-year **Artificial Intelligence** undergraduate at Kafrelsheikh University.  
-I look past surface metrics — turning raw data into clear decisions and building models that hold up beyond notebooks.
-
-Quiet focus. Consistent execution.
+</div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-### Stack
+## About
 
-<p align="left">
-  <img src="assets/icons/python.svg" width="38" alt="Python" title="Python" />&nbsp;
-  <img src="assets/icons/cpp.svg" width="38" alt="C++" title="C++" />&nbsp;
-  <img src="assets/icons/c.svg" width="38" alt="C" title="C" />&nbsp;&nbsp;
-  <img src="assets/icons/pandas.svg" width="38" alt="Pandas" title="Pandas" />&nbsp;
-  <img src="assets/icons/numpy.svg" width="38" alt="NumPy" title="NumPy" />&nbsp;
-  <img src="assets/icons/sklearn.svg" width="38" alt="Scikit-Learn" title="Scikit-Learn" />&nbsp;
-  <img src="assets/icons/matplotlib.svg" width="38" alt="Matplotlib" title="Matplotlib" />&nbsp;
-  <img src="assets/icons/seaborn.svg" width="38" alt="Seaborn" title="Seaborn" />&nbsp;
-  <img src="assets/icons/opencv.svg" width="38" alt="OpenCV" title="OpenCV" />&nbsp;&nbsp;
-  <img src="assets/icons/flask.svg" width="38" alt="Flask" title="Flask" />&nbsp;
-  <img src="assets/icons/git.svg" width="38" alt="Git" title="Git" />&nbsp;
-  <img src="assets/icons/github.svg" width="38" alt="GitHub" title="GitHub" />&nbsp;
-  <img src="assets/icons/vscode.svg" width="38" alt="VS Code" title="VS Code" />&nbsp;
-  <img src="assets/icons/jupyter.svg" width="38" alt="Jupyter" title="Jupyter" />
+Most people ask what a model predicts. I want to know why it predicts it, and where it will break.
+
+I'm a second-year Artificial Intelligence undergraduate at Kafrelsheikh University. I work with data until it stops being numbers and starts being decisions: a discount past 20% that loses money and sells nothing extra, a handful of customers carrying most of the revenue, a pattern that only appears after the third `groupby`.
+
+Right now that means **Exploratory Data Analysis** and classical **Machine Learning**. Next is **NLP** and **Deep Learning**, but only once the foundations are solid enough to deserve them.
+
+The same rule runs through my study schedule and my training log: show up, repeat, measure, adjust. Mastery is mostly consistency that nobody applauds.
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Stack
+
+<p align="center">
+  <img src="assets/icons/python.svg" width="52" alt="Python" />&nbsp;
+  <img src="assets/icons/cpp.svg" width="52" alt="C++" />&nbsp;
+  <img src="assets/icons/c.svg" width="52" alt="C" />&nbsp;
+  <img src="assets/icons/pandas.svg" width="52" alt="Pandas" />&nbsp;
+  <img src="assets/icons/numpy.svg" width="52" alt="NumPy" />&nbsp;
+  <img src="assets/icons/sklearn.svg" width="52" alt="Scikit-Learn" />&nbsp;
+  <img src="assets/icons/matplotlib.svg" width="52" alt="Matplotlib" />&nbsp;
+  <img src="assets/icons/seaborn.svg" width="52" alt="Seaborn" />&nbsp;
+  <img src="assets/icons/opencv.svg" width="52" alt="OpenCV" />
 </p>
 
-<sub>Python · C++ · C · Pandas · NumPy · Scikit-Learn · Matplotlib · Seaborn · OpenCV · Flask · Git · GitHub · VS Code · Jupyter</sub>
+<p align="center">
+  <img src="assets/icons/flask.svg" width="52" alt="Flask" />&nbsp;
+  <img src="assets/icons/html5.svg" width="52" alt="HTML5" />&nbsp;
+  <img src="assets/icons/docker.svg" width="52" alt="Docker" />&nbsp;
+  <img src="assets/icons/git.svg" width="52" alt="Git" />&nbsp;
+  <img src="assets/icons/github.svg" width="52" alt="GitHub" />&nbsp;
+  <img src="assets/icons/vscode.svg" width="52" alt="VS Code" />&nbsp;
+  <img src="assets/icons/jupyter.svg" width="52" alt="Jupyter" />
+</p>
 
-<sub>`Data Structures` · `Algorithms` · `OOP` · `EDA` · `Machine Learning`</sub>
+<p align="center">
+  <sub>Python · C++ · C · Pandas · NumPy · Scikit-Learn · OpenCV · Flask · Docker · Git</sub>
+</p>
+
+<p align="center">
+  <code>Data Structures</code> · <code>Algorithms</code> · <code>OOP</code> · <code>EDA</code> · <code>Machine Learning</code>
+</p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-### Path
+## Direction
 
-<img src="assets/roadmap.svg" width="100%" alt="Path: EDA, Machine Learning, NLP, Deep Learning" />
+<img src="assets/roadmap.svg" width="100%" alt="Roadmap: EDA, Machine Learning, NLP, Deep Learning" />
 
 <br/>
 
 <div align="center">
 
-<sub><i>Consistent execution builds mastery.</i></sub>
+*Continuous, consistent execution is what builds mastery.*
+
+<sub>My work lives in the <a href="https://github.com/I7xiiq?tab=repositories">repositories</a> tab. Everything there is academic and learning work, not production systems.</sub>
 
 </div>
+
